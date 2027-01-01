@@ -2,6 +2,10 @@
 
 A standalone, local-first video-production toolkit extracted from a working media workflow. It accepts media files you own or have permission to edit; it does not connect to, sign in to, or post to social platforms by itself.
 
+## Project background and real-world use
+
+MaxMedia grew out of a workflow in which the creator supplied source content, and the internal system prepared and published material on YouTube, Instagram, and Threads. The project has been under development since at least August 2026. The open-source module handles video preparation and verification; integrations with personal accounts are not included in the public release.
+
 ## What it does
 
 - Inspect a local video, record its SHA-256, metadata and sampled frames; extract speech audio when present.
